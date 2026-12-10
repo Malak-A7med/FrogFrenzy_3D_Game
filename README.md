@@ -33,54 +33,6 @@ FrogFrenzy/
 └── README.md
 ```
 
----
-
-## 🖥️ How to Run
-
-### Linux (Ubuntu/Debian)
-```bash
-# 1. Install libraries
-sudo apt-get install freeglut3-dev
-
-# 2. Build the game
-make
-
-# 3. Run
-./FrogFrenzy
-```
-
-### Linux (Fedora/CentOS)
-```bash
-sudo dnf install freeglut-devel
-make
-./FrogFrenzy
-```
-
-### macOS
-```bash
-# freeglut comes with Xcode Command Line Tools
-make
-./FrogFrenzy
-```
-
-### Windows (MinGW / Code::Blocks)
-```bash
-# Download freeglut from: https://www.transmissionzero.co.uk/software/freeglut-devel/
-# Then compile:
-g++ main.cpp -o FrogFrenzy.exe -lopengl32 -lglu32 -lfreeglut -std=c++11
-```
-
-### Windows (Visual Studio)
-1. Download **freeglut** or use **NuGet: freeglut**
-2. Add all files to the project
-3. In Project Properties:
-   - Additional Include Dirs: freeglut include folder
-   - Additional Lib Dirs: freeglut lib folder
-   - Additional Dependencies: `opengl32.lib; glu32.lib; freeglut.lib`
-4. Build & Run
-
----
-
 ## 🎮 Controls
 
 | Key | Action |
