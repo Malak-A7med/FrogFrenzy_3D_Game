@@ -1,5 +1,5 @@
-# 🐸 FROG FRENZY
-## OpenGL C++ Game Project
+# 🐸 Frog Frenzy: The Great Crossing
+## A real-time 3D Frogger-style arcade game built in C++ and OpenGL — road, river, day/night mode and free camera.
 
 ---
 
