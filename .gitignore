@@ -1,0 +1,18 @@
+# Build output
+FrogFrenzy
+*.o
+*.obj
+*.exe
+
+# Visual Studio
+.vs/
+Debug/
+Release/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
