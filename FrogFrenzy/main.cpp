@@ -10,9 +10,6 @@
 //   ESC                = Quit
 //   Mouse drag (free cam) = Rotate camera
 // =============================================
-#include <windows.h>
-#include <mmsystem.h>
-#pragma comment(lib, "winmm.lib")
 #include <GL/gl.h>
 #include <GL/glu.h>
 #include <GL/glut.h>
